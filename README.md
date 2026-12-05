@@ -8,6 +8,6 @@ A collection of small C programs and exercises for practicing core language and 
 - Singly linked lists: insertion, deletion, lookup, printing, and reversal
 
 ## Build
-Compile an individual source file that contains main with a C compiler, for example: gcc Binary_search.c -o Binary_search
+Compile an individual source file that contains main with a C compiler. For example: gcc Linked_list.c -o Linked_list
 
 Some files are function examples rather than standalone programs. The repository also contains compiled executable files.
